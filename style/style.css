@@ -1,0 +1,302 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+}
+
+:root {
+  --primary: rgba(0, 0, 255, 0.5);
+  --hover: #3737c8;
+  --footer: rgba(0, 0, 0, 0.3);
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FOR THE NAVBAR AND UL STYLING */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f6f6;
+  padding: 1.8rem 5rem;
+  position: sticky;
+}
+
+.header {
+  position: sticky;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.nav-bar .logo span {
+  color: var(--primary);
+}
+
+.nav-bar ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-bar a {
+  text-decoration: none;
+  color: #000;
+  transition: all 0.5s;
+}
+
+.nav-bar .menu a:hover {
+  color: var(--hover);
+}
+
+.nav-bar:first-child ul a {
+  font-size: 20px;
+  padding: 10px;
+}
+
+/* FOR THE SEARCH ICON */
+.search-box {
+  position: relative;
+  background-color: #f5f6fa;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  padding-left: 10px;
+}
+
+.search-box input {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border: none;
+  background-color: transparent;
+  font-size: 16px;
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  margin-left: 10px;
+}
+
+.search-box i {
+  cursor: pointer;
+}
+
+.search-box input::placeholder {
+  color: #847878;
+  padding-left: 5px;
+}
+
+.search-box:focus-within {
+  border: 2px solid #0e0a0a;
+  transition: border 2s;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem;
+  gap: 2rem;
+}
+
+.hero .img-container img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.hero h1 {
+  margin-bottom: 2rem;
+}
+
+.hero p {
+  line-height: 2;
+  font-size: 18px;
+}
+
+.flex {
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.skill-container,
+.contact-container {
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-container .contact-link {
+  text-decoration: none;
+  background-color: #000;
+  color: #fff;
+  padding: 10px 20px;
+  margin-top: 5rem;
+  display: inline-block;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: background-color 0.8s, color 0.8s;
+  border: 2px solid #000;
+}
+
+.contact-container .contact-link:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.contact-container .contact-link:hover i {
+  transition: transform 0.5s;
+  transform: translateX(8px);
+}
+
+.flex h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2em;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.skill-section li {
+  padding: 8px 0;
+  font-size: 1.05em;
+}
+
+.skill-section span {
+  color: var(--primary);
+  margin-right: 6px;
+}
+
+.skill-section p {
+  text-align: center;
+  font-size: 1.1em;
+}
+
+.skill-section .heading {
+  color: var(--primary);
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+/* CONTACT PAGE */
+form {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact-form .form-group {
+  margin-bottom: 20px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+  font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 5px rgba(10, 116, 218, 0.3);
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: var(--hover);
+}
+
+.heading-contact {
+  text-align: center;
+  margin: 3rem 0 1rem 0;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-transform: uppercase;
+  font-size: 2rem;
+}
+
+/* ABOUT PAGE */
+.about-section {
+  margin: 2rem;
+}
+
+.about-section a {
+  color: #0a74da;
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 6px;
+  transition: color 0.3s ease;
+}
+
+.about-section h1 {
+  color: #0a74da;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.about-section p {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  color: #444;
+  text-align: justify;
+}
+
+/* THE FOOTER SECTION */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--footer);
+  /* color: #fff; */
+  font-size: 0.95em;
+  margin-top: 40px;
+}
